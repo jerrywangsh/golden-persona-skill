@@ -11,7 +11,7 @@
 ## 安装
 
 - **Codex**：把整个 `golden-persona/` 复制到 `~/.agents/skills/`。如果只给某个项目使用，放到该项目的 `.agents/skills/`。在 Codex 中可以用 `$golden-persona` 调用。[Codex 官方说明](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
-- **Claude**：将整个 `golden-persona/` 文件夹压缩成 ZIP，在 **Customize → Skills** 中上传。ZIP 内第一层应为 `golden-persona/`。如果账户没有上传选项，检查是否启用了自定义技能权限。[Claude 官方说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+- **Claude**：下载 [golden-persona.zip](https://github.com/jerrywangsh/golden-persona-skill/releases/latest/download/golden-persona.zip)，在 **Customize → Skills** 中上传。如果账户没有上传选项，检查是否启用了自定义技能权限。[Claude 官方说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 - **支持 Agent Skills 的其他工具**：按该工具的方式导入 `golden-persona/`，保留文件夹结构。
 
 ## 快速开始
